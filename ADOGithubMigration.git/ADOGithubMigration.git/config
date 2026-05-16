@@ -1,0 +1,10 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = true
+	ignorecase = true
+[remote "origin"]
+	url = https://dev.azure.com/sibyraju1998/DotnetMigrationDemo/_git/ADOGithubMigration
+	tagOpt = --no-tags
+	fetch = +refs/*:refs/*
+	mirror = true
