@@ -1,0 +1,3 @@
+# pack-refs with: peeled fully-peeled sorted 
+f052fb0d995971031ff11f159a70cb0d0b08fefb refs/heads/feature/my-changes
+f052fb0d995971031ff11f159a70cb0d0b08fefb refs/heads/main
